@@ -1,0 +1,178 @@
+*{
+  box-sizing: border-box;
+}
+ body {
+            background-image: url(./Data/you.jfif);
+            background-repeat: no-repeat;
+            background-size: 2000px 490px;
+        }
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  padding-left: 700px;
+}
+.icon{
+  color: white;margin: 20px 0 0 50px;
+}
+ul li a {
+  display: inline;
+  padding: 14px 30px;
+  text-decoration: none;
+  color: white;
+}
+.sbs{
+  display: flex;
+  padding: 50px 30px 0px 30px;
+  color: white;
+}
+.mtv{
+  padding: 0px 10px 0 80px;font-size:23px;margin: 0 0 0 50px;
+}
+.get{
+  padding: 8px 20px;margin-top: 30px;margin-right: 18px;background-color: red;border: none;border-radius: 15px;color: white ;
+}
+.more{
+  padding:8px 20px ;margin-top: 30px;border: 1px solid white;border-radius: 15px;background-color: transparent;color: white;
+}
+.jazz{
+  display: flex;
+  background-color: rgb(45, 45, 69);
+  justify-content:space-between;
+  padding: 10px 150px 20px 150px;
+  border-radius: 30px;
+  margin: 0 50px;
+  color: white; 
+}
+ .event p{
+  padding: 0 0 0 20px;
+ }
+ .upcoming{
+  display: flex;
+padding: 50px 50px;
+ }
+ .upcoming button{
+  margin-left: 10px;
+  margin-top: 30px;
+  border-radius: 20px;
+  padding: 8px 20px 8px 10px;
+  border: none;
+ }
+ .dance{
+  display: flex;
+  justify-content: space-around;
+  margin: 0 100px 0 130px;
+  padding: 0; 
+
+ }
+ .dance img {
+  width: 320px ;
+  height: 200px;
+border-radius: 20px;
+padding: 0 ;
+  box-shadow: 2px px  0px  gray ;
+  margin:0px 0px;
+ }
+ .desc{
+    box-shadow: 2px 7px 7px 0px  gray ;
+    border-radius: 20px ;
+    margin: 4px;
+    padding: 8px 5px;
+    margin-right:  10px;
+ }
+ .danc{
+   display: flex;
+  justify-content: space-around;
+  margin: 0 100px 0 120px;
+  padding: 0; 
+ }
+ .danc img{
+    width: 320px ;
+  height: 200px;
+border-radius: 20px;
+padding: 0 ;
+  box-shadow: 2px px  0px  gray ;
+  margin:30px 10px 0 10px;
+ }
+ .desc{
+  box-shadow: 2px 7px 7px 0px  gray ;
+    border-radius: 20px ;
+    margin: 0px;
+    padding: 8px 5px;
+    margin-right:  10px;
+ }
+ .carton{
+  display: flex;
+width: 100%;
+margin-top: 20px;padding: 0;margin-bottom: 0;background-color: rgb(231, 187, 221);
+ }
+ .carton img{
+  width: 400px ;
+  height: 245px;
+  margin:0px 80px 0px 130px;margin-bottom: 0px;
+
+ }
+ 
+ .carton button{
+  padding: 12px 65px;
+  border-radius: 20px;
+  background-color: rgb(222, 51, 125);
+  border: none;
+  color: white;
+  margin: 20px 10px 0 0px;
+ }
+ .carton h2 {
+  padding: 50px 0 0 0;
+
+ }
+ .logo{
+display: flex;
+width: 40%;
+height: 30px;
+justify-content: space-around;
+margin: 0 90px 40px 180px;
+ }
+ .logo img{
+  margin: 0 20px 0 70px;
+  box-shadow:2px 2px 3px gray;
+  border-radius: 5%;
+ }
+ .logo2{
+  display: flex;
+  width: 20%;
+  height: 25px;
+margin: 0 90px 0px 90px;
+
+ }
+  .logo2 img{
+  margin: 0 0 0 120px;
+  box-shadow:2px 2px 3px gray;
+  border-radius: 5%;
+ }
+ .last{
+  display: flex;
+  margin: 0 190px;
+ }
+ .last div img{
+    width: 95%;
+  height: 150px;
+  margin: 0 ;
+  border-radius: 15px;
+ }
+ footer{
+  display: flex;
+  background-color: rgb(42, 4, 118);
+  color: white;
+ }
+ .foot img{
+  width: 10%;
+  height: 30px;
+  margin: 0 10px;
+  border-radius: 150px;
+ }
+ .foot {
+  margin: 40px 0 0 90px;
+ }
+ /* reponsive */
+ 
